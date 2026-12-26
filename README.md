@@ -1,0 +1,1 @@
+Reads a CSV stream of systemd timer runs for Docker layer cleanup, exits cleanly on SIGPIPE, and reports stale jobs via stderr and exit code.
