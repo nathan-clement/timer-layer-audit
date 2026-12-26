@@ -1,0 +1,5 @@
+# nathan-clement/timer-layer-audit
+.env
+data/
+.pytest_cache/
+*.swo
